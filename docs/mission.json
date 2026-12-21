@@ -36,13 +36,13 @@
     {
       "id": "R05",
       "title": "Legacy",
-      "status": "CANDIDATE",
+      "status": "MERGED",
       "dependency": "R04"
     },
     {
       "id": "R06",
       "title": "Possibility",
-      "status": "PLANNED",
+      "status": "CANDIDATE",
       "dependency": "R05"
     },
     {
