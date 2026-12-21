@@ -42,13 +42,13 @@
     {
       "id": "R06",
       "title": "Possibility",
-      "status": "CANDIDATE",
+      "status": "MERGED",
       "dependency": "R05"
     },
     {
       "id": "R07",
       "title": "Sanctuary",
-      "status": "PLANNED",
+      "status": "CANDIDATE",
       "dependency": "R06"
     },
     {
