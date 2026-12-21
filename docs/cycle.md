@@ -1,0 +1,7 @@
+# Executed local cycle
+
+The integrated reference uses an actual bounded graph search to choose the exact three-stage histogram → table → row-count path. The path remains a hypothesis until a separately authorized **fixed synthetic fixture** runs. Independent logic groups sorted values and compares the complete table and row count. Synthetic participant roles are distinct; they do not identify humans. The peer view and consent step do not dispatch anything. Integration closes the mock settlement once and writes all nine records into the portable Continuum journal in order. Wonder produces evidence-linked next questions only. Repeat runs from identical inputs yield the same archive, without host-specific timings or arbitrary code execution. The controlled API can persist the cycle receipt locally; it is never uploaded and computational authority is never transferred.
+
+Independent review found that the first integrated prototype returned stage dictionaries by reference. The repaired implementation detaches inputs and outputs canonically and a regression verifies that mutating either public view cannot alter the archival receipt.
+
+The independent integration audit also exercised direct-call admission gates. Verification now recomputes the entire histogram/table/report, workspace checksum value and the fixed terms/readiness receipt; public persistence replays the packet before storing summary evidence. This is mathematical and synthetic-role consistency, not production authentication.
