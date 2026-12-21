@@ -24,13 +24,13 @@
     {
       "id": "R03",
       "title": "Continuum",
-      "status": "CANDIDATE",
+      "status": "MERGED",
       "dependency": "R02"
     },
     {
       "id": "R04",
       "title": "Symbiosis",
-      "status": "PLANNED",
+      "status": "CANDIDATE",
       "dependency": "R03"
     },
     {
