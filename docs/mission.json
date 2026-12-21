@@ -1,0 +1,87 @@
+{
+  "schema": "phiemergence.mission.v1",
+  "directive": "1437ac6e2715806bbcfd9c4ba9b62e5bd392f0aaca0314c994d1b464381ba5d1",
+  "authority": "none",
+  "rungs": [
+    {
+      "id": "R00",
+      "title": "Constitution",
+      "status": "CANDIDATE",
+      "dependency": null
+    },
+    {
+      "id": "R01",
+      "title": "Concordia",
+      "status": "PLANNED",
+      "dependency": "R00"
+    },
+    {
+      "id": "R02",
+      "title": "Emergence",
+      "status": "PLANNED",
+      "dependency": "R01"
+    },
+    {
+      "id": "R03",
+      "title": "Continuum",
+      "status": "PLANNED",
+      "dependency": "R02"
+    },
+    {
+      "id": "R04",
+      "title": "Symbiosis",
+      "status": "PLANNED",
+      "dependency": "R03"
+    },
+    {
+      "id": "R05",
+      "title": "Legacy",
+      "status": "PLANNED",
+      "dependency": "R04"
+    },
+    {
+      "id": "R06",
+      "title": "Possibility",
+      "status": "PLANNED",
+      "dependency": "R05"
+    },
+    {
+      "id": "R07",
+      "title": "Sanctuary",
+      "status": "PLANNED",
+      "dependency": "R06"
+    },
+    {
+      "id": "R08",
+      "title": "Unison",
+      "status": "PLANNED",
+      "dependency": "R07"
+    },
+    {
+      "id": "R09",
+      "title": "Wonder",
+      "status": "PLANNED",
+      "dependency": "R08"
+    },
+    {
+      "id": "R10",
+      "title": "Observatory",
+      "status": "PLANNED",
+      "dependency": "R09"
+    }
+  ],
+  "experiments": {
+    "A": "voluntary agreement",
+    "B": "typed composition",
+    "C": "knowledge continuity",
+    "D": "verified settlement",
+    "E": "historical correction",
+    "F": "bounded exploration",
+    "G": "protected workspace",
+    "H": "attenuation",
+    "I": "bounded questions",
+    "J": "full lifecycle",
+    "K": "adversarial refusal",
+    "L": "deterministic replay"
+  }
+}

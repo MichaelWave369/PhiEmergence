@@ -1,0 +1,1 @@
+{"schema":"phiemergence.capability-bootstrap.v1","id":"synthetic.sum","version":1,"inputs":["integer-vector"],"outputs":["integer"],"evidence":"DECLARED","authority":"none"}
