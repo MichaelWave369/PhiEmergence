@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 import sqlite3
+from contextlib import closing
 from tempfile import TemporaryDirectory
 import unittest
 
@@ -69,7 +70,7 @@ class JournalTests(unittest.TestCase):
             if corrupt:
                 with self.assertRaises(ValueError):
                     Journal(path)
-                with sqlite3.connect(path) as db:
+                with closing(sqlite3.connect(path)) as db:
                     self.assertEqual(db.execute("PRAGMA user_version").fetchone()[0], 1)
                     self.assertIsNone(db.execute("SELECT name FROM sqlite_master WHERE name='journal_digest'").fetchone())
             else:

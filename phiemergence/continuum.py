@@ -132,9 +132,9 @@ class Journal:
 
     def __init__(self, path):
         self.db = sqlite3.connect(str(path), isolation_level=None, timeout=3.0)
-        self.db.execute("PRAGMA busy_timeout=3000")
-        self.db.execute("PRAGMA synchronous=FULL")
         try:
+            self.db.execute("PRAGMA busy_timeout=3000")
+            self.db.execute("PRAGMA synchronous=FULL")
             self._migrate()
             self.verify()
         except BaseException:
