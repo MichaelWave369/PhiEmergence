@@ -11,3 +11,5 @@ Baseline `41a4b304d3adef259c13ddfc49da04e39125207d`: public MIT-only; no open PR
 - R03 first hosted Windows job https://github.com/MichaelWave369/PhiEmergence/actions/runs/50708091068/job/156472132777 exposed an open SQLite test handle during temporary directory teardown (WinError 32). Explicitly close validation connection; retain every migration and rollback assertion. Constructor setup failures also close the handle.
 
 - R03 [#4](https://github.com/MichaelWave369/PhiEmergence/pull/4), exact head `122cab672430142c47d3dddd21255e5f97150b07`, main `9abf9254eecc691f11279ebc5301fe66d449d831`, 15 local Python tests and [Linux/Windows PR CI](https://github.com/MichaelWave369/PhiEmergence/actions/runs/50708204595).
+
+- R04 [#5](https://github.com/MichaelWave369/PhiEmergence/pull/5), exact head `c56ac5b90ffbcfbbeaa84e41fb0c5732c099dfdc`, main `0ed753a6b31c3b056df7eb267ac508ba1d747c92`, 19 local Python tests and [Linux/Windows PR CI](https://github.com/MichaelWave369/PhiEmergence/actions/runs/50708339170).

@@ -30,13 +30,13 @@
     {
       "id": "R04",
       "title": "Symbiosis",
-      "status": "CANDIDATE",
+      "status": "MERGED",
       "dependency": "R03"
     },
     {
       "id": "R05",
       "title": "Legacy",
-      "status": "PLANNED",
+      "status": "CANDIDATE",
       "dependency": "R04"
     },
     {

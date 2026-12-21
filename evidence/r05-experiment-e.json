@@ -1,0 +1,285 @@
+{
+  "after": [
+    {
+      "content": {
+        "lineage": "experiment-e",
+        "narrative": "Which sample is stable?",
+        "record_type": "question",
+        "target": null
+      },
+      "dependencies": [],
+      "digest": "4bf68d8e1f33b03cf05b14d49c63b1b4779aa001e1e8251b5fe223c881831335",
+      "kind": "legacy",
+      "object_id": "q",
+      "previous": null,
+      "provenance": [
+        "fixture:experiment-e"
+      ],
+      "sequence": 1,
+      "status": "recorded",
+      "status_evidence": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "content": {
+        "lineage": "experiment-e",
+        "narrative": "Run controlled observation",
+        "record_type": "experiment",
+        "target": null
+      },
+      "dependencies": [
+        "4bf68d8e1f33b03cf05b14d49c63b1b4779aa001e1e8251b5fe223c881831335"
+      ],
+      "digest": "10dc1d579b22f7e3c30ed36089eca897ff0d299a04e91d8d721d2a8995ed9737",
+      "kind": "legacy",
+      "object_id": "x",
+      "previous": "8feab9a426c2a05f9ecf6f91a181958f1fe0cd183fb65d238c5eaf842a10329b",
+      "provenance": [],
+      "sequence": 2,
+      "status": "recorded",
+      "status_evidence": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "content": {
+        "lineage": "experiment-e",
+        "narrative": "Sample A appears stable",
+        "record_type": "result",
+        "target": null
+      },
+      "dependencies": [
+        "10dc1d579b22f7e3c30ed36089eca897ff0d299a04e91d8d721d2a8995ed9737"
+      ],
+      "digest": "b8da26abae3fd43d61d826287b6c5117601f5b21f2010220528f23a8fe6e5feb",
+      "kind": "legacy",
+      "object_id": "r",
+      "previous": "bc508b1c013d8f40ee5bd40de53b06cd696e28af6e3fda3f3762f8db2a5630f3",
+      "provenance": [],
+      "sequence": 3,
+      "status": "superseded",
+      "status_evidence": "184ee6b4c0b795646202a12fd5a16114899ff9514eb93447f49330b419019f09",
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "content": {
+        "lineage": "experiment-e",
+        "narrative": "Use A for follow-up",
+        "record_type": "result",
+        "target": null
+      },
+      "dependencies": [
+        "b8da26abae3fd43d61d826287b6c5117601f5b21f2010220528f23a8fe6e5feb"
+      ],
+      "digest": "7b6ce7711323e844274e998d04710b91157615cb7ef4a3be527a84bd57b87b89",
+      "kind": "legacy",
+      "object_id": "derived",
+      "previous": "841a06161eaefc09c28c220d01e38e41564ce8ede1e4de035f84562c6dbb305a",
+      "provenance": [],
+      "sequence": 4,
+      "status": "dependency_invalidated",
+      "status_evidence": "184ee6b4c0b795646202a12fd5a16114899ff9514eb93447f49330b419019f09",
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "content": {
+        "lineage": "experiment-e",
+        "narrative": "Repeat did not support A",
+        "record_type": "failure",
+        "target": null
+      },
+      "dependencies": [
+        "10dc1d579b22f7e3c30ed36089eca897ff0d299a04e91d8d721d2a8995ed9737"
+      ],
+      "digest": "b82fe757466b6546cc6cd4128a2f4354499f49d005868788e61bbed970b4c5a2",
+      "kind": "legacy",
+      "object_id": "f",
+      "previous": "6b57a22013a85d40b4bc1bd7735a7ab3cb513ab7d1688395eae249b0de7df8d9",
+      "provenance": [],
+      "sequence": 5,
+      "status": "recorded",
+      "status_evidence": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "content": {
+        "lineage": "experiment-e",
+        "narrative": "Repeat conflicts with A conclusion",
+        "record_type": "dissent",
+        "target": null
+      },
+      "dependencies": [
+        "b8da26abae3fd43d61d826287b6c5117601f5b21f2010220528f23a8fe6e5feb",
+        "b82fe757466b6546cc6cd4128a2f4354499f49d005868788e61bbed970b4c5a2"
+      ],
+      "digest": "178cfccfced944c19fe897c6375d51f4b9adae14fdc0e17d1e00f6ebda377d29",
+      "kind": "legacy",
+      "object_id": "d",
+      "previous": "fd39ff0b883a0c6a6c34719f9ad0eeb75485db721ce3f64e3b71712cd86ddad7",
+      "provenance": [],
+      "sequence": 6,
+      "status": "recorded",
+      "status_evidence": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "content": {
+        "lineage": "experiment-e",
+        "narrative": "Stability remains unresolved",
+        "record_type": "correction",
+        "target": "b8da26abae3fd43d61d826287b6c5117601f5b21f2010220528f23a8fe6e5feb"
+      },
+      "dependencies": [
+        "b8da26abae3fd43d61d826287b6c5117601f5b21f2010220528f23a8fe6e5feb",
+        "178cfccfced944c19fe897c6375d51f4b9adae14fdc0e17d1e00f6ebda377d29"
+      ],
+      "digest": "184ee6b4c0b795646202a12fd5a16114899ff9514eb93447f49330b419019f09",
+      "kind": "legacy",
+      "object_id": "c",
+      "previous": "b483caa523deedc5c4c88f03d2d840f00c517ac68bcb9824b80909e7c77e0d5c",
+      "provenance": [],
+      "sequence": 7,
+      "status": "recorded",
+      "status_evidence": null,
+      "supersedes": null,
+      "version": 1
+    }
+  ],
+  "authority": "none",
+  "before": [
+    {
+      "content": {
+        "lineage": "experiment-e",
+        "narrative": "Which sample is stable?",
+        "record_type": "question",
+        "target": null
+      },
+      "dependencies": [],
+      "digest": "4bf68d8e1f33b03cf05b14d49c63b1b4779aa001e1e8251b5fe223c881831335",
+      "kind": "legacy",
+      "object_id": "q",
+      "previous": null,
+      "provenance": [
+        "fixture:experiment-e"
+      ],
+      "sequence": 1,
+      "status": "recorded",
+      "status_evidence": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "content": {
+        "lineage": "experiment-e",
+        "narrative": "Run controlled observation",
+        "record_type": "experiment",
+        "target": null
+      },
+      "dependencies": [
+        "4bf68d8e1f33b03cf05b14d49c63b1b4779aa001e1e8251b5fe223c881831335"
+      ],
+      "digest": "10dc1d579b22f7e3c30ed36089eca897ff0d299a04e91d8d721d2a8995ed9737",
+      "kind": "legacy",
+      "object_id": "x",
+      "previous": "8feab9a426c2a05f9ecf6f91a181958f1fe0cd183fb65d238c5eaf842a10329b",
+      "provenance": [],
+      "sequence": 2,
+      "status": "recorded",
+      "status_evidence": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "content": {
+        "lineage": "experiment-e",
+        "narrative": "Sample A appears stable",
+        "record_type": "result",
+        "target": null
+      },
+      "dependencies": [
+        "10dc1d579b22f7e3c30ed36089eca897ff0d299a04e91d8d721d2a8995ed9737"
+      ],
+      "digest": "b8da26abae3fd43d61d826287b6c5117601f5b21f2010220528f23a8fe6e5feb",
+      "kind": "legacy",
+      "object_id": "r",
+      "previous": "bc508b1c013d8f40ee5bd40de53b06cd696e28af6e3fda3f3762f8db2a5630f3",
+      "provenance": [],
+      "sequence": 3,
+      "status": "recorded",
+      "status_evidence": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "content": {
+        "lineage": "experiment-e",
+        "narrative": "Use A for follow-up",
+        "record_type": "result",
+        "target": null
+      },
+      "dependencies": [
+        "b8da26abae3fd43d61d826287b6c5117601f5b21f2010220528f23a8fe6e5feb"
+      ],
+      "digest": "7b6ce7711323e844274e998d04710b91157615cb7ef4a3be527a84bd57b87b89",
+      "kind": "legacy",
+      "object_id": "derived",
+      "previous": "841a06161eaefc09c28c220d01e38e41564ce8ede1e4de035f84562c6dbb305a",
+      "provenance": [],
+      "sequence": 4,
+      "status": "recorded",
+      "status_evidence": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "content": {
+        "lineage": "experiment-e",
+        "narrative": "Repeat did not support A",
+        "record_type": "failure",
+        "target": null
+      },
+      "dependencies": [
+        "10dc1d579b22f7e3c30ed36089eca897ff0d299a04e91d8d721d2a8995ed9737"
+      ],
+      "digest": "b82fe757466b6546cc6cd4128a2f4354499f49d005868788e61bbed970b4c5a2",
+      "kind": "legacy",
+      "object_id": "f",
+      "previous": "6b57a22013a85d40b4bc1bd7735a7ab3cb513ab7d1688395eae249b0de7df8d9",
+      "provenance": [],
+      "sequence": 5,
+      "status": "recorded",
+      "status_evidence": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "content": {
+        "lineage": "experiment-e",
+        "narrative": "Repeat conflicts with A conclusion",
+        "record_type": "dissent",
+        "target": null
+      },
+      "dependencies": [
+        "b8da26abae3fd43d61d826287b6c5117601f5b21f2010220528f23a8fe6e5feb",
+        "b82fe757466b6546cc6cd4128a2f4354499f49d005868788e61bbed970b4c5a2"
+      ],
+      "digest": "178cfccfced944c19fe897c6375d51f4b9adae14fdc0e17d1e00f6ebda377d29",
+      "kind": "legacy",
+      "object_id": "d",
+      "previous": "fd39ff0b883a0c6a6c34719f9ad0eeb75485db721ce3f64e3b71712cd86ddad7",
+      "provenance": [],
+      "sequence": 6,
+      "status": "recorded",
+      "status_evidence": null,
+      "supersedes": null,
+      "version": 1
+    }
+  ],
+  "byte_exact_replay": true,
+  "classification": "LOCAL_SYNTHETIC_FIXTURE"
+}
