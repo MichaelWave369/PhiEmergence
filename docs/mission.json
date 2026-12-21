@@ -48,13 +48,13 @@
     {
       "id": "R07",
       "title": "Sanctuary",
-      "status": "CANDIDATE",
+      "status": "MERGED",
       "dependency": "R06"
     },
     {
       "id": "R08",
       "title": "Unison",
-      "status": "PLANNED",
+      "status": "CANDIDATE",
       "dependency": "R07"
     },
     {

@@ -17,3 +17,5 @@ Baseline `41a4b304d3adef259c13ddfc49da04e39125207d`: public MIT-only; no open PR
 - R05 [#6](https://github.com/MichaelWave369/PhiEmergence/pull/6), exact head `19d819aaa1abb57f43b1401e04911481cfb97db1`, main `40374d01f17f0d9656f5424934cf5585fb4ad13a`, 22 local Python tests and [Linux/Windows PR CI](https://github.com/MichaelWave369/PhiEmergence/actions/runs/50708433710).
 
 - R06 [#7](https://github.com/MichaelWave369/PhiEmergence/pull/7), exact head `13bda48e806a63d389fa55fccec41620408d2ccb`, main `4332b27003b0f7ae4bde538b2fca7db8ad218741`, 26 local Python tests and [Linux/Windows PR CI](https://github.com/MichaelWave369/PhiEmergence/actions/runs/50708527588).
+
+- R07 [#8](https://github.com/MichaelWave369/PhiEmergence/pull/8), exact head `8262e51c1753f340435afa67f7cdc4c423b0c6c5`, main `bfc72daa0320468844647317198f28afcc6c3cb7`, 30 local Python tests and [Linux/Windows PR CI](https://github.com/MichaelWave369/PhiEmergence/actions/runs/50708652258).
