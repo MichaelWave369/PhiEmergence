@@ -1,4 +1,6 @@
 import json
+import subprocess
+import sys
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -6,6 +8,11 @@ from phiemergence import acceptance,baseline,continuum,cycle
 from phiemergence.observatory import experience,replay,store_cycle
 
 class EndToEnd(unittest.TestCase):
+    def test_acceptance_cli_matches_pinned_bytes(self):
+        root = Path(__file__).resolve().parents[1]
+        expected = (root / "evidence" / "acceptance.json").read_bytes()
+        actual = subprocess.check_output([sys.executable, "-m", "phiemergence.acceptance"], cwd=root)
+        self.assertEqual(actual, expected)
     def test_all_acceptance_experiments(self):
         out=acceptance.report()
         self.assertEqual(tuple(out["experiments"]),tuple("ABCDEFGHIJKL"))

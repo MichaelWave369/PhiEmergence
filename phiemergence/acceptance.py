@@ -1,6 +1,7 @@
 """Deterministic A–L integration witnesses. No ambient authority."""
 from copy import deepcopy
 import json
+import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from . import baseline, capability, cycle, legacy, possibility, sanctuary, symbiosis, unison, wonder
@@ -101,4 +102,6 @@ def report():
         rows[key]={"status":"PASS_LOCAL_REFERENCE","evidence":fn()}
     return {"schema":"phiemergence.acceptance.v1","authority":"none","experiments":rows}
 
-if __name__=="__main__":print(baseline.canonical(report()).decode("ascii"))
+if __name__ == "__main__":
+    # Portable byte receipt: Windows text stdout translates LF to CRLF.
+    sys.stdout.buffer.write(baseline.canonical(report()) + b"\n")

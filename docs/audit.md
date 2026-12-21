@@ -5,3 +5,7 @@ Clone the exact final commit and inspect the [mission ledger](STATUS.md). Run th
 Inventory covers only the 18 named peers. The source assets are exact documentation references; no live endpoint, execution grant, remote adapters or wallets exist. The single-operation Sandbox uses trusted embedding roles and deterministic local functions, not OS privilege separation. Mock rewards are integer ledger units and have no financial value. Independent implementation checks caught mutable receipt data in the original R10 prototype; regression checks require stable output after input/display mutation, and boolean flags alone cannot promote a result.
 
 If backing out, stop the local process and keep the local `work` directory intact. Use a previously pinned candidate or a normal reviewed revert PR. Do not overwrite journals; use the Continuum export/replay path for recoverable evidence. A SHA-256 supports integrity, not authorship. Use the packaged manifest/checksum and actual hosted run IDs, not a narrative status as evidence.
+
+## Preserved R10 Windows verification failure
+
+The [first Windows PR run](https://github.com/MichaelWave369/PhiEmergence/actions/runs/50709059501/job/156475165012) passed all 45 original Python tests but failed the exact A–L byte comparison at byte 15,978. The preceding bytes matched; Windows text output translated the terminal newline. The repair writes the canonical JSON and one LF directly as bytes. The golden evidence and CI byte comparison are unchanged. A subprocess regression now checks the CLI receipt end to end.
