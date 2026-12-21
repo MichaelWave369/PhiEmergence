@@ -60,13 +60,13 @@
     {
       "id": "R09",
       "title": "Wonder",
-      "status": "CANDIDATE",
+      "status": "MERGED",
       "dependency": "R08"
     },
     {
       "id": "R10",
       "title": "Observatory",
-      "status": "PLANNED",
+      "status": "CANDIDATE",
       "dependency": "R09"
     }
   ],

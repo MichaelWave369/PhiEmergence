@@ -1,0 +1,5 @@
+# Acceptance A–L
+
+Use `python -m phiemergence.acceptance` to produce bounded synthetic receipts; no machine-specific timings enter the deterministic file. A tests consent refusal and expiry; B executes the three-stage typed reference; C reopens byte-exact with unresolved observations; D settles only an independently reviewed fixture; E retains disagreement and imposes correction without deletion; F reports the frontier and caps; G demonstrates logical isolation and exhaustion; H compares available/unavailable attenuated previews; I generates questions only; J executes and restores the nine-stage journal; K rejects attempted authority changes even with rehashed evidence; L independently reruns the deterministic cycle. Focused suites also exercise malformed inputs, version negotiations, active cancellation and withdrawal, replay/migration, stale sources, and duplicate settlements.
+
+No results apply to real people, finance, unrestricted local or remote execution, scientific validity of untested external systems, or physical WaveLab measurement. Browser smoke is a separate acceptance check.

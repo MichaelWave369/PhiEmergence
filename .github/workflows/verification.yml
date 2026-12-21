@@ -30,3 +30,20 @@ jobs:
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           python -m phiemergence --help
           python -m unittest discover -s tests -v
+          python -m phiemergence.acceptance > "$RUNNER_TEMP/phi-em-acceptance.json"
+          cmp evidence/acceptance.json "$RUNNER_TEMP/phi-em-acceptance.json"
+      - name: Check the nine abstract models
+        if: runner.os == 'Linux'
+        shell: bash
+        run: python formal/run.py --require
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903
+        with:
+          node-version: '22.22.1'
+          package-manager-cache: false
+      - name: Validate and build the local Observatory
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm --prefix site ci --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org
+          npm --prefix site test
+          npm --prefix site run build

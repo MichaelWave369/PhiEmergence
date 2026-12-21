@@ -1,0 +1,9 @@
+# Infinite Becoming Observatory
+
+The React + TypeScript studio uses the local Python reference server. This is not a hosted app. Use Node 22.12+ and the locked dependencies: `npm ci --ignore-scripts`, `npm test`, `npm run build`. Serve the resulting `site/dist` through the Python CLI documented in the repository root. Windows uses the same commands in PowerShell; consult the root README for the pinned Python and loopback launch command. No model weights, paid service, external repo changes, or production permission is required.
+
+The 3–6–9 selector reveals stations in architectural order. Arrow keys, Home, and End move between station tabs. A station demonstration explicitly runs the matching Python reference component. Four controls send bounded previews: simulated consent, candidate search, workspace outcomes and the combined cycle seed. No preview grants consent, updates a real workspace or settles real ANC. Capability edges are drawn only from reported backend results; no static discoveries, benchmark claims or integrations are invented. Resource counters, agreements, histories and other details are whatever the selected reference result actually emitted.
+
+Export saves the exact API response bytes. Import is a local-only shape check and does **not** authenticate a digest; explicit replay sends the record to the local independent verifier and displays its response. Session history lives only on the page. The repository inventory reports observations and gaps, not installed capabilities.
+
+Run the optional browser smoke test against the **actual** loopback server after building. In PowerShell, set `$env:PHIEMERGENCE_ORIGIN='http://127.0.0.1:<port>'`; optionally set `PLAYWRIGHT_MODULE` to an existing package and `CHROMIUM_EXECUTABLE` to existing Chrome/Chromium. Then run `node tests/browser-smoke.mjs`. No browser is installed by the test.

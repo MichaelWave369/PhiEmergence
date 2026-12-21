@@ -1,0 +1,57 @@
+:root{font-family:system-ui,sans-serif;background:#111020;color:#f0edfc;color-scheme:dark;line-height:1.55;--stroke:#575070;--panel:#1c1830;--lav:#e1c2ff;--quiet:#c7bada}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 82% 0%,#3b2358 0,transparent 45%),radial-gradient(ellipse at 4% 2%,#27244d 0,transparent 27%)}
+main{max-width:1120px;margin:auto;padding:clamp(14px,4vw,42px)}
+header{padding:24px 0 14px}
+header h1{font-size:clamp(2.75rem,8vw,5.6rem);letter-spacing:-.063em;line-height:1.03;margin:.32em 0 .18em;color:#f8eaff}
+header h1 span{display:block;font-size:clamp(1.1rem,4vw,1.7rem);letter-spacing:.04em;margin-top:14px;color:#f0ccff}
+header p{max-width:51rem;font-size:clamp(1rem,2vw,1.25rem)}
+.pill{display:inline-block;background:#211d39;border:1px solid #8464a4;border-radius:24px;padding:6px 13px;font-size:.78rem;font-weight:750;letter-spacing:.16em}
+.pill span,.quiet{color:var(--quiet)}
+.boundary{padding:14px 16px;border-left:4px solid #f0cb96;background:#322537;border-radius:8px;margin:14px 0 18px;color:#f8e6d0}
+.workspace{padding:clamp(12px,3vw,24px);margin:16px 0;border:1px solid var(--stroke);border-radius:17px;background:var(--panel);min-width:0}
+.title,.actions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.actions{justify-content:flex-start;align-items:end;margin:14px 0}
+h2{margin:0 0 .25em;font-size:clamp(1.2rem,4vw,1.8rem)}
+h3{margin:.4em 0;font-size:1.2rem}
+p{margin:.5em 0}
+button,input,textarea,select{font:inherit;color:#fff5ff;background:#2f2447;border:1px solid #997bab;border-radius:8px;min-height:44px;padding:8px 10px;min-width:0}
+button{cursor:pointer;font-weight:650;text-align:start}
+button:hover:enabled{background:#523d6f}
+button:disabled{cursor:default;opacity:.62}
+button[aria-pressed=true],button[aria-selected=true],.primary{background:#dec0f8;color:#241033}
+button[aria-pressed=true]:hover,button[aria-selected=true]:hover,.primary:hover:enabled{background:#efd6ff;color:#241033}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible,summary:focus-visible{outline:3px solid #f9d38c;outline-offset:2px}
+.tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr));gap:9px}
+.tabs button{min-height:64px}
+.number{display:block;font-weight:600;font-size:.8rem}
+.range{display:flex;gap:7px}
+.range button{min-width:44px;text-align:center}
+.panel{padding:14px 0 0;border-top:1px solid var(--stroke);margin-top:12px}
+.cycle{margin-top:14px}
+label{display:grid;gap:4px;max-width:100%}
+input{max-width:100%}
+textarea{width:100%;font-family:ui-monospace,monospace;resize:vertical}
+details{margin:.8em 0;padding:9px 0;border-top:1px solid var(--stroke)}
+summary{cursor:pointer;font-weight:700}
+.preview>button{margin-top:6px}
+.digest,dd,time,.events span{overflow-wrap:anywhere;white-space:pre-wrap}
+.tag{font-weight:700;border:1px solid var(--stroke);padding:1px 6px;border-radius:6px}
+.facts{margin:0;display:grid;gap:8px;padding:4px}
+.facts div,.data-list>li,.graph li{padding:8px;border:1px solid var(--stroke);border-radius:8px;background:#19162b;min-width:0}
+dt{font-weight:700;color:var(--lav);overflow-wrap:anywhere}
+dd{margin:0;min-width:0}
+.data-list,.events{padding-left:1.6rem}
+.data-list>li{margin:.45em 0}
+.graph ul{list-style:none;padding:0;display:grid;gap:6px}
+.graph li,.events li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:8px;overflow-wrap:anywhere}
+.graph li>:nth-child(2){color:var(--lav)}
+.events li{border-bottom:1px solid var(--stroke);padding:8px;grid-template-columns:minmax(0,1.3fr) minmax(0,.5fr) minmax(0,2.2fr)}
+[role=alert]{color:#ffd3a7}
+footer{color:var(--quiet);padding:14px 0}
+.sr-only{width:1px;height:1px;position:absolute;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.table-wrap{overflow:auto}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{text-align:left;border-bottom:1px solid var(--stroke);padding:8px;overflow-wrap:anywhere;vertical-align:top}
+thead th{color:var(--lav)}
