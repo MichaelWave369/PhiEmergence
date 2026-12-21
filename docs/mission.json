@@ -6,13 +6,13 @@
     {
       "id": "R00",
       "title": "Constitution",
-      "status": "CANDIDATE",
+      "status": "MERGED",
       "dependency": null
     },
     {
       "id": "R01",
       "title": "Concordia",
-      "status": "PLANNED",
+      "status": "CANDIDATE",
       "dependency": "R00"
     },
     {
