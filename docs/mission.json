@@ -18,13 +18,13 @@
     {
       "id": "R02",
       "title": "Emergence",
-      "status": "CANDIDATE",
+      "status": "MERGED",
       "dependency": "R01"
     },
     {
       "id": "R03",
       "title": "Continuum",
-      "status": "PLANNED",
+      "status": "CANDIDATE",
       "dependency": "R02"
     },
     {
