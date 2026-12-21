@@ -3,3 +3,5 @@
 Baseline `41a4b304d3adef259c13ddfc49da04e39125207d`: public MIT-only; no open PR, active ruleset, protected main, or initial run observed. No conflict in observed designation. No settings edited. Directive text receipt SHA-256 `1437ac6e2715806bbcfd9c4ba9b62e5bd392f0aaca0314c994d1b464381ba5d1`; [machine-readable register](mission.json). Each rung requires exact-head PR and branch checks and verified previous main. Source merge does not authorize public release.
 
 - R00 [#1](https://github.com/MichaelWave369/PhiEmergence/pull/1): branch `28b9dec09008489a5db7959592f2df0256037b74`, main `37980b7355ac706af25ec70851eb40c7126ecdae`, two Python tests and [Linux/Windows PR CI](https://github.com/MichaelWave369/PhiEmergence/actions/runs/50707562311).
+
+- R01 [#2](https://github.com/MichaelWave369/PhiEmergence/pull/2), exact head `63f5d06ebd6da4685a01efca9e149b86d2e9b068`, main `c0e934196427be00695c0f6179b2a2848d14c2c7`, 7 local Python tests and [Linux/Windows PR CI](https://github.com/MichaelWave369/PhiEmergence/actions/runs/50707870228).

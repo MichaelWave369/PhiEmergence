@@ -1,0 +1,167 @@
+{
+  "schema": "phiemergence.inventory.v1",
+  "authority": "none",
+  "capabilities": [],
+  "repositories": [
+    {
+      "repository": "MichaelWave369/Altermath",
+      "revision": "9506ff78dec6e14b5006039b87cc34aba33d0bc9",
+      "assets": [
+        {
+          "path": "README.md",
+          "sha256": "aef4e97a7cc6002fc20cf921bb5adae95c0289d0a563996fd24a6e1319684237"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/Fibfinity369",
+      "revision": "32f34994b5d45f6fdb311466b1225ae5ca7e985e",
+      "assets": [
+        {
+          "path": "README.md",
+          "sha256": "43d6d658495b5306a6ce3fa2952fdf4371cdf9817c3e2d5394fe560485735d8a"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/PhiBot",
+      "revision": "cd5c5f5c406e5788b8ad9fa34ab20aeaab4353bd",
+      "assets": [
+        {
+          "path": "README.md",
+          "sha256": "cff3365a5ca2543ec654349285e43c847f76b97b1b583ac596e5fc9a9a1dc36e"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/PhiEquivalence",
+      "revision": "616e7675bf27bad38de5dfffe596c50f3b11d003",
+      "assets": []
+    },
+    {
+      "repository": "MichaelWave369/PhiField",
+      "revision": "c1d8d453c7cb3ae65fbcc2bed1236cc83dc69e90",
+      "assets": [
+        {
+          "path": "README.md",
+          "sha256": "61e15fdf4013d59c65177f205bc4081e7b9a0254f6f4c47d2b4aaacfcde27ac5"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/PhiGenesis",
+      "revision": "0ea4c24a3b0961fccf7d38cf2d8445e24df391bc",
+      "assets": [
+        {
+          "path": "README.md",
+          "sha256": "05bfb2351ea02edda43ba17ffa91f9fa14416bc9b825db111f3ee8054d2c825d"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/PhiHabitat",
+      "revision": "31ed7e950527baec32f33b4462cdab1f1269a04e",
+      "assets": [
+        {
+          "path": "README.md",
+          "sha256": "94de530c318a3c1274c8b78fe4faba08195835941ecbf411b5d90134b5e851d4"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/PhiInfinitum",
+      "revision": "86b8844136c84a321ddad206a66f8fbc944fc5eb",
+      "assets": [
+        {
+          "path": "docs/research/phi11-bidirectional-geometry.md",
+          "sha256": "0aef066239ddeae8b8907f060bdf46d93099f75ba61ddeb74ea2aa02b640d137"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/PhiLemma",
+      "revision": "548a55cd24540b4b7741bd5e245c0e9b9923367d",
+      "assets": [
+        {
+          "path": "README.md",
+          "sha256": "e8595d7b0c6b3ff16a3c59f2d11a4ecc52f424250a255af6149698e66b39ad60"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/PhiLibertas",
+      "revision": "5eb1acdd885867cf2f6481e36170bfe4fde964ba",
+      "assets": [
+        {
+          "path": "README.md",
+          "sha256": "63caa1371673eb235c01916ba37b7c74825e073bf1c4f473c946119839d5cc69"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/PhiLinux",
+      "revision": "e8abdbf26b1d40609e3469f037c2329e534f4712",
+      "assets": []
+    },
+    {
+      "repository": "MichaelWave369/PhiMadaPrime",
+      "revision": "c1fac41bdc6a3813e4da1bd86f7a0b3b1b92aef8",
+      "assets": [
+        {
+          "path": "docs/ascendancy-anc.md",
+          "sha256": "94bd24236225d57c92f7513b23ef2d1da5252b0a12c92b605083e3e9a85653cd"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/PhiPopulation",
+      "revision": "2b27a0b09861c78512fabc4740603684510c62a1",
+      "assets": [
+        {
+          "path": "README.md",
+          "sha256": "056b245c778b68086484255f75876a68798791382ade75c79dc501e563796b84"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/PhiPropulsion",
+      "revision": "56bc800f37089517ed7045b99ae8d1838090aef9",
+      "assets": [
+        {
+          "path": "README.md",
+          "sha256": "c530d2c8189e670d6fd1c8936ca8cfe2aa18771c2a168977ad2decce82e9b9af"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/PhiStream",
+      "revision": "3dbffe98092bb17843c6ed3d4ff6b129c71a7436",
+      "assets": [
+        {
+          "path": "README.md",
+          "sha256": "9d51640c21b91a5d86f6053fde32ff9bda40acc30766ff9bbb929bffdc13e3e1"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/PhiVitaNova",
+      "revision": "31446735e1e58b43ee8792843059618260a2cfc6",
+      "assets": [
+        {
+          "path": "README.md",
+          "sha256": "87c69c9b4ad1e2398174c74dbbdebce4750bf505d97de51e96fdf4fbf1aeaf56"
+        }
+      ]
+    },
+    {
+      "repository": "MichaelWave369/SuperPhiVessel",
+      "revision": "74368e67fe59faecf42d1b9b6d752e9623981e10",
+      "assets": [
+        {
+          "path": "README.md",
+          "sha256": "67c988de0ac92ea7aa7513dc0317d05877a3c6192dd89496d905340b396392a1"
+        }
+      ]
+    }
+  ]
+}

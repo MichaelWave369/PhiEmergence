@@ -12,13 +12,13 @@
     {
       "id": "R01",
       "title": "Concordia",
-      "status": "CANDIDATE",
+      "status": "MERGED",
       "dependency": "R00"
     },
     {
       "id": "R02",
       "title": "Emergence",
-      "status": "PLANNED",
+      "status": "CANDIDATE",
       "dependency": "R01"
     },
     {
