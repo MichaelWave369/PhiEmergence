@@ -54,13 +54,13 @@
     {
       "id": "R08",
       "title": "Unison",
-      "status": "CANDIDATE",
+      "status": "MERGED",
       "dependency": "R07"
     },
     {
       "id": "R09",
       "title": "Wonder",
-      "status": "PLANNED",
+      "status": "CANDIDATE",
       "dependency": "R08"
     },
     {
